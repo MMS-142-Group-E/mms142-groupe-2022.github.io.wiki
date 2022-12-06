@@ -3,6 +3,7 @@ Welcome to the mms142-groupe-2022 wiki!
 # **Basics**
 ## HTML Structure
 <details open>
+<be>
 ```
 <div id="content">
      <div class="container">
@@ -26,4 +27,5 @@ Welcome to the mms142-groupe-2022 wiki!
 
 </div>
 ```
+<be>
 </details>
