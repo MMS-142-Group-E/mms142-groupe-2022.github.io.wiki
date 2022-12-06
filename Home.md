@@ -2,7 +2,8 @@ Welcome to the mms142-groupe-2022 wiki!
 
 # **Basics**
 ## HTML Structure
-`
+<details open>
+```
 <div id="content">
      <div class="container">
           <div class="row">
@@ -24,4 +25,5 @@ Welcome to the mms142-groupe-2022 wiki!
      </section>
 
 </div>
-`
+```
+</details>
