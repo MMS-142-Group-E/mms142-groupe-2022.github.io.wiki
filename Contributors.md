@@ -16,12 +16,12 @@ We are grateful to the following individuals for their contributions to this pro
 * Vea Bianca Horfilla
 
 # Division of Labor
-1. Project manager: responsible for overall project planning, coordination, and communication.
-2. Researcher: responsible for conducting research on art generators and their disruptive effects on various fields and markets.
-3. Writer: responsible for creating written content for the website, including summaries of research findings, case studies, and analysis.
-4. Designer: responsible for creating visual design elements for the website, such as layout, typography, and graphics.
-5. Front-end developer: responsible for implementing the website's design and functionality using JavaScript, CSS, and HTML.
-1. Quality assurance (QA) tester: responsible for testing the website to ensure it is functioning correctly and free of errors.
+### Project manager: responsible for overall project planning, coordination, and communication.
+### Researcher: responsible for conducting research on art generators and their disruptive effects on various fields and markets.
+### Writer: responsible for creating written content for the website, including summaries of research findings, case studies, and analysis.
+### Designer: responsible for creating visual design elements for the website, such as layout, typography, and graphics.
+### Front-end developer: responsible for implementing the website's design and functionality using JavaScript, CSS, and HTML.
+### Quality assurance (QA) tester: responsible for testing the website to ensure it is functioning correctly and free of errors.
 ## Project Manager
 * Anna Porsche Gutierrez
 * Kent Christopher Hinaloc
