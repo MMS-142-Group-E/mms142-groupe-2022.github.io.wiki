@@ -61,3 +61,6 @@ We are grateful to the following individuals for their contributions to this pro
 * Joyce Anne Garcia
 * Kent Christopher Hinaloc
 * Vea Bianca Horfilla
+
+# Template Copyright
+© Copyright 2020 - Exhibiz - Event Conference Website Template by Designesia
