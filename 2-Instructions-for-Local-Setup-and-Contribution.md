@@ -7,7 +7,6 @@
 5. Save your changes and view them by refreshing the webpage in your web browser.
 
 # Instructions for contribution
-Instructions for contribution:
 1. If you wish to contribute to the project, first create a fork of the repository using the "Fork" button on the GitHub page.
 2. Clone your fork of the repository to your local machine using the following command: git clone https://github.com/[USERNAME]/[REPOSITORY].git
 3. Create a new branch for your changes using the following command: git branch [BRANCHNAME]
