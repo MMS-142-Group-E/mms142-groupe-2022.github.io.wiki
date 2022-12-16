@@ -16,8 +16,7 @@ We are grateful to the following individuals for their contributions to this pro
 * Vea Bianca Horfilla
 
 # Division of Labor
-### Project manager
-Responsible for overall project planning, coordination, and communication.
+### Project manager ### Responsible for overall project planning, coordination, and communication.
 ### Researcher
 Responsible for conducting research on art generators and their disruptive effects on various fields and markets.
 ### Writer
