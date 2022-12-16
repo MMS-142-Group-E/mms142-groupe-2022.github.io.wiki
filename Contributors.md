@@ -16,6 +16,7 @@ We are grateful to the following individuals for their contributions to this pro
 * Vea Bianca Horfilla
 
 # Division of Labor
+## Role Descriptions
 * Project manager: responsible for overall project planning, coordination, and communication.
 * Researcher: responsible for conducting research on art generators and their disruptive effects on various fields and markets.
 * Writer: responsible for creating written content for the website, including summaries of research findings, case studies, and analysis.
