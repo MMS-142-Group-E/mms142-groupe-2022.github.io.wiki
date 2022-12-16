@@ -12,6 +12,8 @@ The website features a sleek and modern layout, utilizing a dark cyber wave colo
 
 The website is responsive, with smooth transitions and a navigatable side menu located in the upper right corner. The layout is designed to be user-friendly and easy to navigate, with clear headings and organized content. Additionally, the layout is optimized for viewing on a range of devices, ensuring a seamless user experience across desktop and mobile platforms.
 
+The website features a comprehensive reference section at the bottom, which includes links to relevant articles, research papers, and other resources on AI art generators. This section serves as a valuable resource for those seeking to learn more about the topic and explore the latest developments in the field.
 
-# Resources
 # Instructions for Local Setup and Contribution
+
+# Contributors
